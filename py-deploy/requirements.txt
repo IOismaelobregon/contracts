@@ -4,7 +4,7 @@
 #
 #    ./compile-requirements
 #
-aiohttp==3.8.3
+aiohttp==3.13.4
     # via web3
 aiosignal==1.2.0
     # via aiohttp
@@ -23,7 +23,7 @@ cached-property==1.5.2
     # via
     #   py-ecc
     #   py-evm
-certifi==2020.12.5
+certifi==2024.7.4
     # via requests
 chardet==4.0.0
     # via requests
@@ -40,7 +40,7 @@ cytoolz==0.11.0
     # via
     #   eth-keyfile
     #   eth-utils
-eth-abi==2.1.1
+eth-abi==5.0.1
     # via
     #   eth-account
     #   eth-tester
@@ -108,7 +108,7 @@ hexbytes==0.2.1
     #   eth-rlp
     #   trie
     #   web3
-idna==2.10
+idna==3.7
     # via
     #   requests
     #   yarl
@@ -136,7 +136,7 @@ parsimonious==0.8.1
     # via eth-abi
 pendulum==2.1.2
     # via trustlines-contracts-deploy (setup.py)
-protobuf==3.19.5
+protobuf==5.29.6
     # via web3
 py-ecc==4.1.0
     # via py-evm
@@ -144,7 +144,7 @@ py-evm==0.5.0a3
     # via eth-tester
 py-solc-x==1.1.1
     # via contract-deploy-tools
-pycryptodome==3.9.9
+pycryptodome==3.19.1
     # via
     #   eth-hash
     #   eth-keyfile
@@ -158,7 +158,7 @@ python-dateutil==2.8.1
     # via pendulum
 pytzdata==2020.1
     # via pendulum
-requests==2.25.1
+requests==2.33.0
     # via
     #   ipfshttpclient
     #   py-solc-x
@@ -190,7 +190,7 @@ trustlines-contracts-bin==2.0.0
     # via trustlines-contracts-deploy (setup.py)
 typing-extensions==3.7.4.3
     # via trie
-urllib3==1.26.2
+urllib3==2.6.3
     # via requests
 varint==1.0.2
     # via multiaddr
